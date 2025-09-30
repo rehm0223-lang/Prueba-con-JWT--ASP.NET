@@ -10,5 +10,9 @@
         public string? Cabecera { get; set; }
 
 
+        public Plataforma? Plataforma { get; set; }
+        public FuenteDatosSql? FuenteSql { get; set; }
+        public ICollection<Reporte> Reportes { get; set; } = new List<Reporte>();
+
     }
 }

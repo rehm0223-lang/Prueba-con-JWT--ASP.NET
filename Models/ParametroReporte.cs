@@ -10,6 +10,6 @@
         public string? TipoDato { get; set; }
 
 
-        public Reporte? reporte { get; set; };
+        public Reporte? Reporte { get; set; };
     }
 }

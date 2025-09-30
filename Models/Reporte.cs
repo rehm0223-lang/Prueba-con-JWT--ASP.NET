@@ -14,6 +14,6 @@
         public Repositorio? Repositorio { get; set; }
         public ICollection<ParametroReporte> Parametros { get; set; } = new List<ParametroReporte>();
         public ICollection<LogEjecucion> Logs { get; set; } = new List<LogEjecucion>();
-        public ICollection<ReportePlataforma> reportesplataformas { get; set; } = new List<ReportePlataforma>();
+        public ICollection<ReportePlataforma> ReportePlataformas { get; set; } = new List<ReportePlataforma>();
     }
 }

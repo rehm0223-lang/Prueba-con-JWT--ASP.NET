@@ -4,6 +4,6 @@
     {
         public long IdRepositorioSql { get; set; }
         public string? SentenciaSql { get; set; }
-        public Repositorio? repositorio { get; set; }
+        public Repositorio? Repositorio { get; set; }
     }
 }
